@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="100" viewBox="0 0 300 100">
+<title>Facebook</title>
+<style>
+@font-face{font-family:JB;src:url(data:font/woff2;base64,d09GMgABAAAAAAQEABAAAAAAB6wAAAOpAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGiAbHhwoBmA/U1RBVDYAVBEICoRchAgLEgABNgIkAxIEIAWEHAcgDAcbLgZRlDBKI9kXBzaR6R5YEQwgi9noaXbgTUt7mBEoyU8sbvicQ18iyIZtdr9SehWSoLpDISzGIDzGoGtVGNuMJtzf69T35Thtv0KMpgCgyEByAEgObgWiEddyCG4vbbQVAW+HlKVgpkRVEW1CV4qQov4v829c8fn//73T/2t7YPVIooyjOfHfxsQ1aG6gLMA1sH38eQNw0wJMG8YucAk/F2gHhNAQAg6txjUc1HppLZxWhQJa+ItCEN86LKrXCDbQh6rGYxRFTN6QBw43x5AQ8kDSQhENOw8qgA8dn/7+d9FePKKmofd1QJY8xjSxEJoS/RDmEWeqexFONqVHXUKqCBm6AQIkKugnEuhnYRto15SqdjA4OvyHHVTuu/JcrpWr5UI5K1gQoh9+F2iCbqANnyjAXOWQ0pez/Q9gb9LVxscDWzvYkGJrsAJwRKJO2EdTBySJpr5g4ZMbPjggzXuQGOHIyd168wFCWHgFk5+pPsvCMWAxCbVk2BTTaSV2LFPb3LIJlNySYElWPt5Zhy9XacgOXb7k7m6Lbw9Y1XI/eppahkc0kGKSIP0ejU24HkNn+UrF6JPWnrzTl39N0ickgZY6urGsUtvQsREf0REXOVvRfbpksKmV7WHq+7tpx9TsFkVwQ6oiLUqxFvZ/MXwc6s/IKkokgrum57jvIjHpIUgqS6Q1jKnzbCdjGmEThZTVFCExzpy8mmyG2BaFMjGtM39VktYRHUTBDWmI5t6ojfjk9ymryR+S4zeieonmIQ1Etsi4pNTOvNU8TwKtMjmbOTRTG5n5KC2a1/dYyYdq3GW+mavpqU8yXH+BmuO+tVbz8cz904+85pa/tX6HteYAIpGSCBIswSBXMJibbyaYc3NJ51KFtLNJiXfThNR7AAAACACIFIvc2KfOHbZZ/5oi0XcAcLJ9+7ySerz5e6YKAdlYt6ouQfDXJVDSwnl/B4iljfJ/NauVoVKxYjWKITSdabpR741XkWh1SiRyC178pihseolSp3NUsUVdX21HNaPKBXXrApKCdoOQ7GK2XnY3jCM8A4pRkV4UPQ1GA46GilqvYpxeEt0oGkY9yvCMeNFqcAw0JHh6rHqcbj002qd+EsRIEC9eG79MxSQy5ySrF1Ppo0fpHmX248L9cqV4JkO6T+P3kyDOBT+1JYKrZD6o1I39WhxmLOTrC/1qvO5eurA59+tl0iNDrFgqGq0p+tBiMDfcKnaFdmPvwBdOxBKvJAEIsQ9h7qI6AAA=) format('woff2')}
+text{font-family:JB,monospace}
+@media (prefers-reduced-motion:no-preference){
+g[class]{transform-box:fill-box;transform-origin:center;animation:pop 12s infinite backwards}
+g.flip{animation-name:flip}g.drop{animation-name:drop}g.light{animation-name:light}
+@keyframes pop{0%,92%,100%{opacity:0;transform:scale(.25)}3%{transform:scale(1.08)}5%,88%{opacity:1;transform:scale(1)}}
+@keyframes flip{0%,92%,100%{opacity:0;transform:rotateY(90deg)}5%,88%{opacity:1;transform:rotateY(0)}}
+@keyframes drop{0%,92%,100%{opacity:0;transform:translateY(-22px)}4%,88%{opacity:1;transform:none}}
+@keyframes light{0%,86%,100%{opacity:0}3%,81%{opacity:1;filter:brightness(1)}12%{filter:brightness(1.8)}17%{filter:brightness(1)}}
+}
+</style>
+<rect x="1" y="1" width="298" height="98" rx="22" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="2"/>
+<g class="flip" style="animation-delay:100ms"><g transform="translate(32 31) scale(1.5833333333333333)"><path fill="#1E0B0C" d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"/></g></g><g class="pop" style="animation-delay:300ms"><text x="90" y="59" font-size="25" fill="#1E0B0C" text-anchor="start">Facebook</text></g><g class="pop" style="animation-delay:660ms"><rect x="264" y="23" width="10" height="10" rx="3" fill="#E1141A" /></g></svg>

@@ -1,35 +1,19 @@
-![👋 Hi, my name is ngthanhvu](https://i.imgur.com/nalqQ8e.png)
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg"><img width="100%" alt="THANH VU | Full-stack developer building web apps and DevOps tools | Buon Ma Thuot, Vietnam" src="profile/cards/header-light.svg"></picture></p>
 
-![Profile views](https://komarev.com/ghpvc/?username=ngthanhvu&label=Profile%20views&color=0e75b6&style=flat)
-![GitHub Mini Badge](https://ghstats.dev/api/mini?username=ngthanhvu&metric=repos)
-![GitHub Mini Badge](https://ghstats.dev/api/mini?username=ngthanhvu&metric=streak)
-![GitHub Mini Badge](https://ghstats.dev/api/mini?username=ngthanhvu&metric=commits)
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img width="100%" alt="Build a square-by-square GitHub profile - today | Explore networking for DevOps and SRE - this week | Ship a contribution snake and stack badges - Nov 2026 | Create my first profile README - Nov 2023" src="profile/cards/about-light.svg"></picture></p>
 
-Hey there 👋
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><img width="100%" alt="TypeScript, JavaScript, Vue.js, Nuxt, Node.js, Express, MongoDB, PostgreSQL, Tailwind CSS, Docker, Git, GitHub, VS Code, Figma, Linux, Python" src="profile/cards/stack-light.svg"></picture></p>
 
-I'm ngthanhvux, a full-stack developer with a passion for building modern, scalable, and user-friendly web applications. I work across both front-end and back-end development, with a growing interest in DevOps. I enjoy turning ideas into clean, efficient, and high-performance digital experiences.
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img width="49%" alt="Commits 820, PRs 47, Issues 16, Stars 123, Repos 35 (Sample data)" src="profile/cards/stats-light.svg"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img width="49%" alt="Languages by size TypeScript 44%, Vue 23%, JavaScript 15%, Go 10%, Python 6%, CSS 2% (Sample data)" src="profile/cards/languages-light.svg"></picture></p>
 
-Want to know more about me? [Check out my portfolio.](https://ngthanhvu.com/)
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img width="100%" alt="1289 contributions, current streak 3, longest 13 days (Sample data)" src="profile/cards/streak-light.svg"></picture></p>
 
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=ts,js,vue,nuxtjs,nodejs,express,mongodb,postgres,tailwind,docker,git,github,vscode,figma,linux,python,pinia,html,css,sass&theme=dark&perline=10" alt="Tech Stack" />
-  </a>
-</p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-dark.svg"><img width="100%" alt="Selected projects" src="profile/cards/projects-light.svg"></picture></p>
 
-<picture>
-  <source
-    media="(prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/ngthanhvu/ngthanhvu/output/github-snake-dark.svg"
-  />
-  
-  <source
-    media="(prefers-color-scheme: light)"
-    srcset="https://raw.githubusercontent.com/ngthanhvu/ngthanhvu/output/github-snake.svg"
-  />
-  
-  <img
-    alt="GitHub contribution snake animation"
-    src="https://raw.githubusercontent.com/ngthanhvu/ngthanhvu/output/github-snake.svg"
-  />
-</picture>
+<p align="center"><a href="https://github.com/ngthanhvu/learn-network"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg"><img width="49%" alt="learn-network - Practice networking in the browser with Docker labs, quizzes and subnet drills." src="profile/cards/project-1-light.svg"></picture></a> <a href="https://github.com/ngthanhvu/vietqr-golang"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg"><img width="49%" alt="vietqr-golang - Generate and decode VietQR payment codes in a Vue and Go app." src="profile/cards/project-2-light.svg"></picture></a></p>
+
+<p align="center"><a href="https://github.com/ngthanhvu/docker-manager"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg"><img width="49%" alt="docker-manager - Monitor containers, stream logs and open terminals on the web or desktop." src="profile/cards/project-3-light.svg"></picture></a> <a href="https://github.com/ngthanhvu/portfolio"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-4-dark.svg"><img width="49%" alt="portfolio - My personal site and blog, built with Nuxt." src="profile/cards/project-4-light.svg"></picture></a></p>
+
+<p align="center"><a href="https://facebook.com/ngthanhvu"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/facebook-dark.svg"><img width="23%" alt="Facebook" src="profile/cards/facebook-light.svg"></picture></a> <a href="https://www.instagram.com/ngthanhvu/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/instagram-dark.svg"><img width="23%" alt="Instagram" src="profile/cards/instagram-light.svg"></picture></a> <a href="https://github.com/ngthanhvu"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/github-dark.svg"><img width="23%" alt="GitHub" src="profile/cards/github-light.svg"></picture></a> <a href="mailto:vunt@ngthanhvu.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/email-dark.svg"><img width="23%" alt="Email" src="profile/cards/email-light.svg"></picture></a></p>
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg"><img width="100%" alt="git push origin main - Everything up-to-date" src="profile/cards/footer-light.svg"></picture></p>

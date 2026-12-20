@@ -1,0 +1,100 @@
+{
+  "username": "ngthanhvu",
+  "name": "THANH VU",
+  "role": "Full-stack developer building web apps and DevOps tools",
+  "location": "Buon Ma Thuot, Vietnam",
+  "photo": "../avatar.jpg",
+  "crop": {
+    "left": 255,
+    "top": 232,
+    "width": 720,
+    "height": 720
+  },
+  "about": [
+    [
+      "Build a square-by-square GitHub profile",
+      "today"
+    ],
+    [
+      "Explore networking for DevOps and SRE",
+      "this week"
+    ],
+    [
+      "Ship a contribution snake and stack badges",
+      "Nov 2026"
+    ],
+    [
+      "Create my first profile README",
+      "Nov 2023"
+    ]
+  ],
+  "stack": [
+    "TypeScript",
+    "JavaScript",
+    "Vue.js",
+    "Nuxt",
+    "Node.js",
+    "Express",
+    "MongoDB",
+    "PostgreSQL",
+    "Tailwind CSS",
+    "Docker",
+    "Git",
+    "GitHub",
+    "VS Code",
+    "Figma",
+    "Linux",
+    "Python"
+  ],
+  "projects": [
+    {
+      "name": "learn-network",
+      "url": "https://github.com/ngthanhvu/learn-network",
+      "description": "Practice networking in the browser with Docker labs, quizzes and subnet drills.",
+      "language": "TypeScript",
+      "tags": [
+        "Docker",
+        "MDX",
+        "SRE"
+      ]
+    },
+    {
+      "name": "vietqr-golang",
+      "url": "https://github.com/ngthanhvu/vietqr-golang",
+      "description": "Generate and decode VietQR payment codes in a Vue and Go app.",
+      "language": "Go",
+      "tags": [
+        "Vue",
+        "Inertia",
+        "EMVCo"
+      ]
+    },
+    {
+      "name": "docker-manager",
+      "url": "https://github.com/ngthanhvu/docker-manager",
+      "description": "Monitor containers, stream logs and open terminals on the web or desktop.",
+      "language": "Vue",
+      "tags": [
+        "Go",
+        "Docker",
+        "Tauri"
+      ]
+    },
+    {
+      "name": "portfolio",
+      "url": "https://github.com/ngthanhvu/portfolio",
+      "description": "My personal site and blog, built with Nuxt.",
+      "language": "Vue",
+      "tags": [
+        "Nuxt",
+        "Blog"
+      ]
+    }
+  ],
+  "links": {
+    "Facebook": "https://facebook.com/ngthanhvu",
+    "Instagram": "https://www.instagram.com/ngthanhvu/",
+    "GitHub": "https://github.com/ngthanhvu",
+    "Email": "mailto:vunt@ngthanhvu.com"
+  }
+}
